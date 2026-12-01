@@ -8,8 +8,7 @@ from dotenv import load_dotenv
 
 # --- Setup ---
 load_dotenv()
-openai.api_key = st.secrets["OPENAI_API_KEY"]
-api_key = os.getenv("API_KEY")
+api_key = os.getenv("OPENAI_API_KEY")
 client = openai.OpenAI(api_key=api_key)
 
 if "messages" not in st.session_state:
